@@ -1,0 +1,1 @@
+C:\isaacsim-6.0.0\python.bat run_lesson.py --ch 1
